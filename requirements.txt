@@ -1,0 +1,3 @@
+rich>=13.0
+Pillow>=10.0
+mutagen>=1.47
